@@ -2135,6 +2135,9 @@ new SignupService(fake).signup("ali@example.com");
 assert fake.sent.size() == 1;
 ```
 
+
+
+
 **🔁 Follow-up Interview Questions:**
 
 1. إيه الفرق بين Composition وAggregation من ناحية الـ lifecycle؟
@@ -2142,9 +2145,34 @@ assert fake.sent.size() == 1;
 3. إمتى يكون Inheritance مبرر؟ (IS-A حقيقي + سلوك ثابت + substitutability)
 4. إيه عيوب Field Injection؟
 5. إزاي تحل Circular Dependency؟
-6. هل DI لازم يكون framework؟ (لأ، ممكن manual wiring في الـ main)
-7. إيه الفرق بين DI وService Locator؟
-8. إزاي Constructor Injection بيساعد الـ unit testing؟
+```java
+//this called circular dependency
+public class OrderService
+{
+private final PaymentService paymentService;
+
+public OrderService(PaymentService ps)
+{
+this.paymentService =ps;
+}
+}
+
+public class PaymentService
+{
+private final OrderService orderService;
+
+public PaymentService(OrderService os)
+{
+this.orderService =os;
+}
+}
+
+
+```
+
+1. هل DI لازم يكون framework؟ (لأ، ممكن manual wiring في الـ main)
+2. إيه الفرق بين DI وService Locator؟
+3. إزاي Constructor Injection بيساعد الـ unit testing؟
 
 **⚠️ Common Interview Trap:**
 

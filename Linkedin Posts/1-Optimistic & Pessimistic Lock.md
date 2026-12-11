@@ -137,7 +137,7 @@ final version
 
 المفروض الكمية النهائية تكون 3، لكن ممكن يحصل إن آخر Update يكتب فوق نتيجة الـ Update الأول، ووقتها نخسر جزء من التعديلات!
 
-هنا استخدمت **Optimistic Locking** عن طريق `@Version`.
+هنا استخدمت Optimistic Locking عن طريق @Version.
 
 الفكرة ببساطة إن Hibernate بيضيف Version Check مع كل Update، عشان يتأكد إن البيانات متغيرتش من وقت ما قرأناها.
 
@@ -155,20 +155,20 @@ AND version = 0;
 
 لما الـ Request التاني ييجي يعمل Update باستخدام الـ Version القديمة (0)، مش هيلاقي أي Row مطابقة للشرط في الـ WHERE.
 
-وبالتالي الـ Update هيفشل، وHibernate هيكتشف التعارض ويرمي `OptimisticLockException` أو استثناء متعلق بالـ Optimistic Locking.
+وبالتالي الـ Update هيفشل، وHibernate هيكتشف التعارض ويرمي `OptimisticLockException` أو  Exception  متعلق بالـ Optimistic Locking. 
 
 وبكده منعنا مشكلة الـ Lost Updates.
 
-**طيب المشكلة التانية؟**
+طيب المشكلة التانية؟
 
 في بعض العمليات الحساسة، مش عايزين نستنى لحد ما يحصل Conflict ونكتشفه، لكن عايزين نمنع الـ Transactions التانية من تعديل نفس الـ Row أثناء تنفيذ عمليتنا.
 
-هنا استخدمت **Pessimistic Locking** عن طريق `PESSIMISTIC_WRITE`.
+هنا استخدمت Pessimistic Locking عن طريق PESSIMISTIC_WRITE.
 
 وده بيخلي الـ Database تعمل Row-Level Lock على البيانات اللي بنتعامل معاها.
 
 يعني أول Transaction لما تمسك Lock على Row معينة، أي Transaction تانية تحاول تعمل Lock متعارض على نفس الـ Row هتضطر تستنى لحد ما الأولى تخلص وتعمل Commit أو Rollback.
 
-وبكده قدرنا نتحكم في الـ Concurrent Updates ونحافظ على سلامة واتساق البيانات (Data Integrity & Consistency).
+وبكده قدرنا نتحكم في الـ Concurrent Updates ونحافظ على  (Data Integrity & Consistency).
 
 وفي النهاية، اختيار نوع الـ Locking بيعتمد على طبيعة الـ Business Scenario ومعدل حدوث الـ Concurrent Updates.

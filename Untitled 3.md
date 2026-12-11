@@ -53,3 +53,6 @@ Fault tolerance :  ان السيرفر يفضل شغال حتي لو جزء من
 اكتب إجابتك تحت 👇
 Replication improve  Read Scalability not write , 
 if i have  DB بتتحمل 10,000 read/sec وعملت 3  replicas   مش هيفرق في حاجه لان كله هيقرا من ال primary  بردوا 
+
+
+Applicationcontext : main ioc container and is responsible for manage beans 

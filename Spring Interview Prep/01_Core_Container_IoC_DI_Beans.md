@@ -224,7 +224,7 @@ flowchart TD
 > **Suppose you have an `INotificationService` interface with two implementations (`EmailNotificationService` and `SmsNotificationService`), both annotated with `@Service`. What happens at startup when `NotificationManager` injects `INotificationService`, and what are the 4 ways to fix it?**
 
 ### 1. Short Answer
-Spring throws `NoUniqueBeanDefinitionException` at startup because it finds two matching beans for `INotificationService` and doesn't know which one to inject. You can resolve this using `@Primary`, `@Qualifier("beanName")`, injecting a `List<INotificationService>` / `Map<String, INotificationService>`, or matching the parameter name to the bean name.
+Spring throws ==🟡`NoUniqueBeanDefinitionException==` at startup because it finds two matching beans for `INotificationService` and doesn't know which one to inject. You can resolve this using `@Primary`, `@Qualifier("beanName")`, injecting a `List<INotificationService>` / `Map<String, INotificationService>`, or matching the parameter name to the bean name.
 
 ### 2. Detailed Explanation
 لما Spring بيجي يحقن `INotificationService`، بيدور **By Type** الأول. لما يلاقي اتنين (`emailNotificationService` و `smsNotificationService`)، مش هيعرف يختار ويضرب `NoUniqueBeanDefinitionException`.

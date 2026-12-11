@@ -161,3 +161,4 @@ Likely mistakes (should be fixed, not documented away)
 17. pgvector timing: fix docker-compose.yml in P0-T1 as the spec suggests, or defer to P4-T1 (the known-issue table allows "0/4")?
 18. Auditor value: is created_by = user UUID acceptable, and do you want lowercase system for background writes? (AuditorAwareImpl currently returns "SYSTEM".)
 19. Local DB drift: .env points to port 5434 while docker-compose.yml publishes 5432. Is the audited DB a separate local instance? "Clean DB" cannot be validated until this is reconciled.
+

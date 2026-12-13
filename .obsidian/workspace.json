@@ -15,7 +15,7 @@
               "state": {
                 "file": "JAVA CORE☕/INTERVIEW questions/114-Instant Data Type in java.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "114-Instant Data Type in java"
@@ -29,7 +29,7 @@
               "state": {
                 "file": "System Design/System Design - Gap Analysis Report.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "System Design - Gap Analysis Report"
@@ -43,7 +43,7 @@
               "state": {
                 "file": "stocksavvy Tasks docs/p3t1.1.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "p3t1.1"
@@ -57,7 +57,7 @@
               "state": {
                 "file": "Untitled 2.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "Untitled 2"
@@ -71,7 +71,7 @@
               "state": {
                 "file": "Medability/3-final edition.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "3-final edition"
@@ -85,7 +85,7 @@
               "state": {
                 "file": "Linkedin Posts/1-Optimistic & Pessimistic Lock.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "1-Optimistic & Pessimistic Lock"
@@ -99,7 +99,7 @@
               "state": {
                 "file": "JAVA CORE☕/INTERVIEW questions/115-Optimistic Locking.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "115-Optimistic Locking"
@@ -111,12 +111,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linkedin Posts/1-Optimistic & Pessimistic Lock.md",
+                "file": "Youtube/30day vids.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
-              "title": "1-Optimistic & Pessimistic Lock"
+              "title": "30day vids"
             }
           },
           {
@@ -127,7 +127,7 @@
               "state": {
                 "file": "Dan Vega Spring Ai/1-Intro.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "1-Intro"
@@ -141,7 +141,7 @@
               "state": {
                 "file": "Untitled 3.md",
                 "mode": "source",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "Untitled 3"
@@ -155,7 +155,7 @@
               "state": {
                 "file": "Dan Vega Spring Ai/2-Spring AI - Prompt Engineering Basics (Messages & Prompt Templates).md",
                 "mode": "preview",
-                "source": true
+                "source": false
               },
               "icon": "lucide-file",
               "title": "2-Spring AI - Prompt Engineering Basics (Messages & Prompt Templates)"
@@ -221,8 +221,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "d9ded0d41573333b",
@@ -330,6 +329,8 @@
   },
   "active": "63ddab5bf03d60ee",
   "lastOpenFiles": [
+    "Dan Vega Spring Ai/3-LLM Response Parsing & Structured Output.md",
+    "Linkedin Posts/1-Optimistic & Pessimistic Lock.md",
     "JAVA CORE☕/INTERVIEW questions/115-Optimistic Locking.md",
     "Dan Vega Spring Ai/2-Spring AI - Prompt Engineering Basics (Messages & Prompt Templates).md",
     "Pasted image 20261211163127.png",
@@ -362,8 +363,6 @@
     "Pasted image 20261210001333.png",
     "Dan Vega Spring Ai/0-.md",
     "Youtube/30day vids.md",
-    "stocksavvy Tasks docs/p3t1.5.md",
-    "Linkedin Posts/1-Optimistic & Pessimistic Lock.md",
     "Linkedin Posts",
     "Pasted image 20261204174404.png",
     "Youtube",

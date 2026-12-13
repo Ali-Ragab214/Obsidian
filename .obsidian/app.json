@@ -7,5 +7,5 @@
     "downscalePercent": 100
   },
   "defaultViewMode": "source",
-  "livePreview": false
+  "livePreview": true
 }

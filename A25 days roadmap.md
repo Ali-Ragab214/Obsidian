@@ -40,7 +40,7 @@
 
 > [!warning] ☕ Java
 > 
-> - [ ] ذاكر توبيك Java — ........
+> - [x] ذاكر توبيك Java — ........
 
 > [!success] 🍃 Spring
 > 
@@ -52,13 +52,13 @@
 
 > [!info] 🚀 Project
 > 
-> - [ ] كمّل شغل على المشروع
+> - [x] كمّل شغل على المشروع
 
 > [!tip] 🔁 Recap
 > 
-> - [ ] راجع Java
+> - [x] راجع Java
 > - [ ] راجع Spring
-> - [ ] راجع System Design
+> - [x] راجع System Design
 
 ---
 

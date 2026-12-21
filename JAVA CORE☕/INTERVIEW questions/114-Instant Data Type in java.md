@@ -10,7 +10,7 @@ java.time.Instant
 
 بيمثل **نقطة زمنية محددة على خط الزمن (Timeline)**، وبيكون معبّر عنها بالنسبة لـ UTC.
 
-```
+```java
 private Instant occurredAt = Instant.now();
 ```
 
@@ -67,3 +67,4 @@ Output:
     
 
 **نصيحة:** لو بتسجل وقت حدوث Event في نظام Multi-Tenant، غالباً `Instant` اختيار ممتاز؛ لأنه بيخزن لحظة زمنية موحدة بغض النظر عن الـ Time Zone الخاص بكل Tenant.
+

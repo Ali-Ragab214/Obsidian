@@ -256,23 +256,23 @@
 
 > كل اسم مقترح بنفس فورمات `رقم-الموضوع.md` عشان يمشي مع ترتيبك الحالي.
 
-| # | اسم الملف المقترح | بيغطي إيه | الأولوية |
-|---|---|---|---|
-| 1 | `31-CAP Theorem & BASE.md` | CAP (Consistency/Availability/Partition Tolerance) + PACELC + BASE vs ACID + أمثلة CP (Postgres) vs AP (Cassandra) | 🔴 High |
-| 2 | `32-Caching Strategies & Redis.md` | Cache-Aside/Write-Through/Write-Behind/Read-Through + Invalidation + LRU/LFU/TTL + Redis vs Memcached + أمثلة SkillHub `GET /products` | 🔴 High |
-| 3 | `33-CDN.md` | إيه هو CDN + كيف بيشتغل (Edge Servers) + Cache Hit/Miss + أمثلة CloudFront/Cloudflare | 🔴 High |
-| 4 | `34-Consistent Hashing.md` | Hash Ring + Virtual Nodes + ليه أحسن من Modulo + علاقة بـ Sharding و Cache | 🔴 High |
-| 5 | `35-Authentication at Scale (JWT & OAuth2).md` | JWT Structure (Header/Payload/Signature) + OAuth2 Flow + Session vs Token + Refresh Token + SSO | 🔴 High |
-| 6 | `36-Back-of-Envelope Estimation.md` | أرقام تحفظها (1M QPS, 1KB per request) + حساب Storage/Bandwidth/Memory + مثال URL Shortener بالأرقام | 🔴 High |
-| 7 | `37-System Design - URL Shortener.md` | أول تصميم كامل: Requirements → Estimation → API Design → DB Design (Base62) → Cache → Scaling | 🔴 High |
-| 8 | `38-System Design - Chat System (WhatsApp).md` | WebSockets + Message Queue + Presence + Fanout + Storage | 🟡 Medium |
-| 9 | `39-System Design - Notification System.md` | Push/Pull + Queue + Retry + Rate Limiting | 🟡 Medium |
-| 10 | `40-Stateless vs Stateful & Session Management.md` | ليه Stateless + JWT vs Sticky Sessions + Session Store (Redis) | 🟡 Medium |
-| 11 | `41-API Gateway & Service Discovery.md` | Gateway Responsibilities + Service Discovery (Eureka/Consul) + Load Balancing مع Discovery | 🟡 Medium |
-| 12 | `42-Resilience Patterns (Circuit Breaker, Retry, Bulkhead).md` | Circuit Breaker States (Closed/Open/Half-Open) + Exponential Backoff + Bulkhead + أمثلة Resilience4j | 🟡 Medium |
-| 13 | `43-Sharding Deep Dive.md` | Range/Hash/Directory + Shard Key Selection + Hot Spots (Celebrity Problem) + Cross-Shard Queries + Resharding | 🟡 Medium |
-| 14 | `44-Observability (Logging, Metrics, Tracing).md` | ELK + Prometheus/Grafana + Jaeger/Zipkin + علاقتها بـ SLI/SLO | 🟢 Low |
-| 15 | `45-SQL vs NoSQL Deep Dive.md` | مقارنة جدولية + أنواع NoSQL الأربعة + متى تستخدم كل واحدة + أمثلة عملية | 🟢 Low |
+| #   | اسم الملف المقترح                                              | بيغطي إيه                                                                                                                              | الأولوية  |
+| --- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| 1   | `31-CAP Theorem & BASE.md`                                     | CAP (Consistency/Availability/Partition Tolerance) + PACELC + BASE vs ACID + أمثلة CP (Postgres) vs AP (Cassandra)                     | 🔴 High   |
+| 2   | `32-Caching Strategies & Redis.md`                             | Cache-Aside/Write-Through/Write-Behind/Read-Through + Invalidation + LRU/LFU/TTL + Redis vs Memcached + أمثلة SkillHub `GET /products` | 🔴 High   |
+| 3   | `33-CDN.md`                                                    | إيه هو CDN + كيف بيشتغل (Edge Servers) + Cache Hit/Miss + أمثلة CloudFront/Cloudflare                                                  | 🔴 High   |
+| 4   | `34-Consistent Hashing.md`                                     | Hash Ring + Virtual Nodes + ليه أحسن من Modulo + علاقة بـ Sharding و Cache                                                             | 🔴 High   |
+| 5   | `35-Authentication at Scale (JWT & OAuth2).md`                 | JWT Structure (Header/Payload/Signature) + OAuth2 Flow + Session vs Token + Refresh Token + SSO                                        | 🔴 High   |
+| 6   | `36-Back-of-Envelope Estimation.md`                            | أرقام تحفظها (1M QPS, 1KB per request) + حساب Storage/Bandwidth/Memory + مثال URL Shortener بالأرقام                                   | 🔴 High   |
+| 7   | `37-System Design - URL Shortener.md`                          | أول تصميم كامل: Requirements → Estimation → API Design → DB Design (Base62) → Cache → Scaling                                          | 🔴 High   |
+| 8   | `38-System Design - Chat System (WhatsApp).md`                 | WebSockets + Message Queue + Presence + Fanout + Storage                                                                               | 🟡 Medium |
+| 9   | `39-System Design - Notification System.md`                    | Push/Pull + Queue + Retry + Rate Limiting                                                                                              | 🟡 Medium |
+| 10  | `40-Stateless vs Stateful & Session Management.md`             | ليه Stateless + JWT vs Sticky Sessions + Session Store (Redis)                                                                         | 🟡 Medium |
+| 11  | `41-API Gateway & Service Discovery.md`                        | Gateway Responsibilities + Service Discovery (Eureka/Consul) + Load Balancing مع Discovery                                             | 🟡 Medium |
+| 12  | `42-Resilience Patterns (Circuit Breaker, Retry, Bulkhead).md` | Circuit Breaker States (Closed/Open/Half-Open) + Exponential Backoff + Bulkhead + أمثلة Resilience4j                                   | 🟡 Medium |
+| 13  | `43-Sharding Deep Dive.md`                                     | Range/Hash/Directory + Shard Key Selection + Hot Spots (Celebrity Problem) + Cross-Shard Queries + Resharding                          | 🟡 Medium |
+| 14  | `44-Observability (Logging, Metrics, Tracing).md`              | ELK + Prometheus/Grafana + Jaeger/Zipkin + علاقتها بـ SLI/SLO                                                                          | 🟢 Low    |
+| 15  | `45-SQL vs NoSQL Deep Dive.md`                                 | مقارنة جدولية + أنواع NoSQL الأربعة + متى تستخدم كل واحدة + أمثلة عملية                                                                | 🟢 Low    |
 
 ---
 

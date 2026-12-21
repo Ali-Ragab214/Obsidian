@@ -103,7 +103,7 @@ Base(Object)
 
 لو عملنا:
 
-```
+```java
 Derived d = new Derived();
 d.print("hello");
 ```

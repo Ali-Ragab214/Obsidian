@@ -4,193 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "87fff02a2263febc",
+        "id": "6e5c767f017b8b42",
         "type": "tabs",
         "children": [
           {
-            "id": "341d5f2570d08e2a",
+            "id": "f31dc2c3b39f7d1f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "JAVA CORE☕/INTERVIEW questions/114-Instant Data Type in java.md",
+                "file": "System Design/33-Partitioning.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "114-Instant Data Type in java"
-            }
-          },
-          {
-            "id": "94ab67ede6153194",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "System Design/System Design - Gap Analysis Report.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "System Design - Gap Analysis Report"
-            }
-          },
-          {
-            "id": "2df776a6f4cc5509",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "A25 days roadmap.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "A25 days roadmap"
-            }
-          },
-          {
-            "id": "d3bb501574d44ca8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Stocksavvy seeded data.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Stocksavvy seeded data"
-            }
-          },
-          {
-            "id": "1e50c876b736ff0b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled 2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled 2"
-            }
-          },
-          {
-            "id": "bdcd1b0d2fbe7666",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Medability/3-final edition.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3-final edition"
-            }
-          },
-          {
-            "id": "aa182b39d84c207e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Linkedin Posts/1-Optimistic & Pessimistic Lock.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1-Optimistic & Pessimistic Lock"
-            }
-          },
-          {
-            "id": "8e18bc4d7b4e0778",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVA CORE☕/INTERVIEW questions/115-Optimistic Locking.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "115-Optimistic Locking"
-            }
-          },
-          {
-            "id": "63ddab5bf03d60ee",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Spring Interview Prep/01_Core_Container_IoC_DI_Beans.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "01_Core_Container_IoC_DI_Beans"
-            }
-          },
-          {
-            "id": "43c0ce1ab11c9490",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "JAVA CORE☕/JAVA_CORE_COMPREHENSIVE_INTERVIEW_QUESTIONS.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "JAVA_CORE_COMPREHENSIVE_INTERVIEW_QUESTIONS"
-            }
-          },
-          {
-            "id": "f939a3aef510c01d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dan Vega Spring Ai/1-Intro.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1-Intro"
-            }
-          },
-          {
-            "id": "81342bae1e7c5d1e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Untitled 3.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Untitled 3"
-            }
-          },
-          {
-            "id": "ccc3d2fed277848c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Dan Vega Spring Ai/2-Spring AI - Prompt Engineering Basics (Messages & Prompt Templates).md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2-Spring AI - Prompt Engineering Basics (Messages & Prompt Templates)"
+              "title": "33-Partitioning"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#chatgpt-mermaid-_r_12s_",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -249,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "d9ded0d41573333b",
@@ -355,51 +187,51 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d3bb501574d44ca8",
+  "active": "f31dc2c3b39f7d1f",
   "lastOpenFiles": [
-    "A25 days roadmap.md",
-    "Stocksavvy seeded data.md",
+    "System Design/31.1-Sharding vs Replication.md",
+    "System Design/33-Partitioning.md",
+    "System Design/21-Replication Types, Lag , Data Consistency Across Shards.md",
+    "System Design/20-Failover & Leader Election & split brain.md",
+    "System Design/19-Stale Read.md",
+    "System Design/18-DB Reblication.md",
+    "System Design/31-system-design-interview-simulation.md",
+    "JAVA CORE☕/INTERVIEW questions/103-Variable Hiding trick.md",
+    "JAVA CORE☕/INTERVIEW questions/101-Lombok Constructors in Spring Boot.md",
+    "JAVA CORE☕/INTERVIEW questions/109-JPA Auditing vs Advanced Auditing (Tracking Current User).md",
+    "JAVA CORE☕/INTERVIEW questions/112-Overloading can occurs in a  child.md",
+    "JAVA CORE☕/INTERVIEW questions/113-AuthenticationEntryPoint interface in Spring Security.md",
+    "JAVA CORE☕/INTERVIEW questions/115-Optimistic Locking.md",
+    "JAVA CORE☕/INTERVIEW questions/114-Instant Data Type in java.md",
+    "JAVA CORE☕/INTERVIEW questions/111-important notes on oop.md",
+    "System Design/32-CAP Theorem  & Base.md",
+    "Pasted image 20261220162808.png",
+    "Pasted image 20261220162737.png",
+    "Pasted image 20261220162647.png",
+    "Pasted image 20261220162618.png",
+    "Pasted image 20261220162506.png",
+    "Pasted image 20261220162426.png",
+    "System Design/System Design - Gap Analysis Report.md",
+    "SOLID/1-S.md",
     "Multithreading in java/1-☕ Java Multithreading — المرحلة الأولى.md",
+    "Medability/3-final edition.md",
+    "Stocksavvy seeded data.md",
+    "A25 days roadmap.md",
     "Pasted image 20261218205638.png",
     "Multithreading in java/3-المرحلة التالتVolatile, ProducerConsumer & Thread Communication.md",
     "Multithreading in java/2-Synchronization & Thread safety.md",
     "stocksavvy Tasks docs/p3t1.1.md",
     "Process-based Multitasking.md",
-    "p1t1.md",
     "Untitled 2",
-    "notes.md",
-    "nest.md",
-    "Multi tenancy in the proj.md",
-    "jj.md",
-    "Linkedin Posts.md",
-    "English Presentation.md",
-    "exams.md",
-    "Circular dep.md",
-    "1freelance.md",
-    "1.md",
-    "System Design/System Design - Gap Analysis Report.md",
-    "JAVA CORE☕/JAVA_CORE_COMPREHENSIVE_INTERVIEW_QUESTIONS.md",
-    "Youtube/30day vids.md",
-    "stocksavvy Tasks docs/p4t1 rest.md",
-    "Dan Vega Spring Ai/4-Building RAG Applications with Spring AI**.md",
-    "Spring Interview Prep/01_Core_Container_IoC_DI_Beans.md",
-    "Linux Funds/1-# Linux Fundamentals for DevOps.md",
     "Linux Funds",
     "م",
-    "Dan Vega Spring Ai/3-LLM Response Parsing & Structured Output.md",
     "Pasted image 20261211163127.png",
     "Pasted image 20261211162528.png",
     "Spring Interview Prep",
     "Pasted image 20261210131043.png",
-    "Pasted image 20261210001452.png",
-    "Pasted image 20261210001348.png",
-    "Pasted image 20261210001335.png",
-    "Pasted image 20261210001333.png",
     "Linkedin Posts",
-    "Pasted image 20261204174404.png",
     "Youtube",
     "stocksavvy Tasks docs",
-    "Pasted image 20260314205515.png",
     "JAVA CORE☕/XX8HscQN",
     "Stock savvy notes",
     "stocksavvy-agent-tasks/TASKS",

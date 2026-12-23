@@ -35,3 +35,6 @@ numbers.add(Integer.valueOf(10));
 وده أحد أهم استخدامات Autoboxing.
 
 ---
+
+autoboxing  
+يعني بنحول من primitive to wrapper 

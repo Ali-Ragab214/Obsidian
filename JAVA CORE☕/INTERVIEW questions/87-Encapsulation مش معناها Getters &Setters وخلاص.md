@@ -20,3 +20,9 @@ account.withdraw(100);
 ```
 
 وهو يقرر هل العملية valid ولا لأ.
+
+
+
+
+بص Encapsulation يعني اننا بنجمع ال  data وال method اللي بنتعامل معاها داخل نفس ال class ونحمي ال internal state من ال invalid input  يعني مثلا حد يخلي ال رصيد بالسالب او العمر وهكذا 
+مش مجرد اخفاء لل fields كمان بنتحكم في ازاي ال object بيتغير ونضمن ان التغييرات دي تحافظ علي ال business rules

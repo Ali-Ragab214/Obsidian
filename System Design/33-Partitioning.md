@@ -205,6 +205,50 @@ WHERE created_at >= '2025-01-01'
 
 لاحظ إننا بنعمل Query على الـ Parent Table `orders`.
 
+# في PostgreSQL، الـ Primary Key في Partitioned Table لازم يتضمن الـ Partition Key، اللي هو `age` هنا.
+عشان كدا جدول اليوزرس اللي تحت هنحتاج نعدله
+
+
+```sql
+
+--wrong 
+CREATE TABLE users 
+(
+id BIGINT PRIMARY KEY, 
+name varchar(50),
+age numeric,
+address varchar(50)
+);
+PARTITION BY RANGE (age)
+
+
+--right
+CREATE TABLE users (
+    id BIGINT,
+    name VARCHAR(50),
+    age NUMERIC,
+    address VARCHAR(50),
+    PRIMARY KEY (id, age)
+)
+PARTITION BY RANGE (age);
+
+
+CREATE TABLE users_18_48
+PARTITION OF users
+FOR VALUES FROM(18)
+TO(100)L
+
+
+CREATE TABLE users_48_100
+PARTITION OF users
+FOR VALUES FROM(18)
+TO(100)L
+
+```
+
+![[Pasted image 20261221175044.png]]
+
+
 PostgreSQL تقدر تعرف إن الـ Query محتاجة بيانات سنة 2025، وبالتالي تستبعد الـ Partitions اللي مستحيل تحتوي على البيانات المطلوبة.
 
 **Partition Pruning**
@@ -277,7 +321,7 @@ Skipped
 
 مثال PostgreSQL:
 
-```
+```sql
 CREATE TABLE orders (
     id BIGINT,
     region VARCHAR(10)
@@ -285,7 +329,7 @@ CREATE TABLE orders (
 PARTITION BY LIST (region);
 ```
 
-```
+```sql
 CREATE TABLE orders_eg
 PARTITION OF orders
 FOR VALUES IN ('EG');
@@ -508,3 +552,4 @@ Partitioning مش زي Replication؛ في Replication بنعمل نسخ من ن�
 تحقق من إجابتي
 
 عايزين نبني الفهم واحدة واحدة لحد ما تقدر تشرح التوبيك ده في Interview من غير ما تحفظ كلام.
+

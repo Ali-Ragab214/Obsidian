@@ -17,7 +17,7 @@
 
 ```java 
 ```
-#  الفرق الجوهري ما بينهم مش في الاداء لان الاتنين has the same time complexity ولكن الفرق  في ال readibilty and the structure  ونقول بقا ال  initilization and condition and update بيتحط فين   وكمان الفرق الجوهري ايضا في ال use cases 
+#  الفرق الجوهري ما بينهم مش في الاداء لان الاتنين has the same time complexity ولكن الفرق  في ال readability and the structure  ونقول بقا ال  initilization and condition and update بيتحط فين   وكمان الفرق الجوهري ايضا في ال use cases 
  and we can write any for loop as a while loop
 
 
@@ -132,9 +132,7 @@ Unknown iterations
 ## for
 
 ```java
-for(initialization;
-    condition;
-    update)
+for(initialization; condition;update)
 {
 }
 ```

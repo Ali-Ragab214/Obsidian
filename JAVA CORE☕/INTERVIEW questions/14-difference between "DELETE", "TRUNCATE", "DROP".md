@@ -4,14 +4,14 @@ Here’s a clean, interview-ready explanation of **DELETE vs TRUNCATE vs DROP** 
 
 # 🔥 Difference between DELETE, TRUNCATE, and DROP
 
-|Feature|DELETE|TRUNCATE|DROP|
-|---|---|---|---|
-|Type|DML (Data Manipulation Language)|DDL (Data Definition Language)|DDL|
-|Removes|Specific rows|All rows|Entire table + structure|
-|WHERE clause|✅ Yes|❌ No|❌ No|
-|Speed|Slow (row-by-row)|Fast|Fastest (removes object)|
-|Rollback|Possible (if transaction used)|Limited (depends on DB)|Not possible (table gone)|
-|Identity reset|❌ No|✅ Yes (in most DBs)|N/A|
+| Feature        | DELETE                           | TRUNCATE                       | DROP                      |
+| -------------- | -------------------------------- | ------------------------------ | ------------------------- |
+| Type           | DML (Data Manipulation Language) | DDL (Data Definition Language) | DDL                       |
+| Removes        | Specific rows                    | All rows                       | Entire table + structure  |
+| WHERE clause   | ✅ Yes                            | ❌ No                           | ❌ No                      |
+| Speed          | Slow (row-by-row)                | Fast                           | Fastest (removes object)  |
+| Rollback       | Possible (if transaction used)   | Limited (depends on DB)        | Not possible (table gone) |
+| Identity reset | ❌ No                             | ✅ Yes (in most DBs)            | N/A                       |
 
 ---
 

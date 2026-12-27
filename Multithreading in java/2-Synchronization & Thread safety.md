@@ -1,6 +1,7 @@
 
 
 ## **إزاي نمنع الـ Threads إنها تبوّظ بيانات بعض؟**
+20,25,39,56,82
 
 في المرحلة الأولى اتعلمنا إزاي نعمل Threads ونشغّلها. دلوقتي هندخل على مشكلة مهمة جدًا: **إيه اللي يحصل لما أكتر من Thread يحاولوا يغيّروا نفس البيانات في نفس الوقت؟**
 
@@ -96,7 +97,7 @@ Thread C
 
 ### **مثال Java مبسط**
 
-```
+```java
 class Cinema {
     int remainingSeats = 1;
 
@@ -226,7 +227,7 @@ synchronized (lockObject) {
 
 مثال على الحجز:
 
-```
+```java
 class Cinema {
     private int remainingSeats = 1;
     private final Object lock = new Object();
@@ -243,6 +244,8 @@ class Cinema {
     }
 }
 ```
+
+
 
 خلينا نفهم اللي حصل:
 
@@ -267,7 +270,7 @@ class Cinema {
 
 بص على المثال ده:
 
-```
+```java
 class Counter {
     int count = 0;
 
@@ -287,7 +290,7 @@ class Counter {
 
 الأصح إننا نخلي الـ Lock Object مشترك:
 
-```
+```java
 class Counter {
     int count = 0;
     private final Object lock = new Object();
@@ -304,7 +307,7 @@ class Counter {
 
 ### **ماذا لو الـ Lock Object كان** `null`**؟**
 
-```
+```java
 Object lock = null;
 
 synchronized (lock) {
@@ -313,6 +316,10 @@ synchronized (lock) {
 ```
 
 ده هيؤدي إلى `NullPointerException`؛ لأن الـ synchronized block محتاج Object فعلي يمسك الـ Lock بتاعه.
+# ### 5. أخطاء لازم تاخد بالك منها
+
+- **`new Object()` جوه الميثود:** كل Thread هيبقى معاها Lock لوحدها، فمفيش حماية.
+- **`lock = null`:** هيرمي `NullPointerException` لأن مفيش Object تمسك الـ Lock بتاعه.
 
 ## **7. مثال الـ Stack — ليه Push وPop محتاجين نفس الـ Lock؟**
 
@@ -343,7 +350,7 @@ synchronized (lock) {
 
 الكود:
 
-```
+```java
 class Stack {
     private int[] array;
     private int top = -1;
@@ -400,7 +407,7 @@ top = -1;
 
 ### **الحل الأول: Synchronized Blocks**
 
-```
+```java
 class Stack {
     private int[] array;
     private int top = -1;
@@ -434,6 +441,7 @@ class Stack {
             return value;
         }
     }
+    
 }
 ```
 
@@ -458,12 +466,37 @@ private final Object popLock = new Object();
 
 **الخلاصة:** لو عمليتين لازم مايتنفذوش مع بعض بسبب إنهم بيعدّلوا نفس الحالة، لازم يتزامنوا على نفس الـ Lock.
 
-## **8. Synchronized Methods — بدل ما تحمي Block، احمي Method كاملة**
+```java 
+public class ArrayStack {
+    private final int[] arr;
+    private int top = -1;
+    private final Object lock = new Object();
 
-لو عايز تحمي الميثود كلها، تقدر تكتب `synchronized` قبل تعريفها.
+    public ArrayStack(int capacity) {
+        arr = new int[capacity];
+    }
 
-بدل:
+    public boolean push(int value) {
+        synchronized (lock) {
+            if (top == arr.length - 1) return false;   // مليان
+            arr[++top] = value;
+            return true;
+        }
+    }
 
+    public int pop() {
+        synchronized (lock) {
+            if (top == -1) throw new IllegalStateException("Stack is empty");
+            return arr[top--];
+        }
+    }
+
+    public boolean isEmpty() {
+        synchronized (lock) {
+            return top == -1;
+        }
+    }
+}
 ```
 public void doWork() {
     synchronized (this) {
@@ -478,13 +511,14 @@ public void doWork() {
 public synchronized void doWork() {
     // Entire method code
 }
-```
+
+```java
 
 الاتنين بيستخدموا نفس الـ Lock في حالة الـ Instance Method، وهو `this`.
 
 ### **مثال Stack باستخدام Synchronized Methods**
 
-```
+``
 class Stack {
     private int[] array;
     private int top = -1;
@@ -536,7 +570,7 @@ class Stack {
 
 تخيّل إن عندنا:
 
-```
+```java
 class Example {
 
     public synchronized void methodA() {
@@ -569,7 +603,8 @@ class Example {
 
 **أولًا: Instance Synchronized Method**
 
-```
+```java
+//instance synchronized method
 public synchronized void instanceMethod() {
     // ...
 }
@@ -606,7 +641,7 @@ synchronized (Example.class) {
 
 ### **مثال مهم**
 
-```
+```java
 class Example {
 
     public synchronized void instanceMethod() {

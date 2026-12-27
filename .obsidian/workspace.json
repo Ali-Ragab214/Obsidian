@@ -23,8 +23,43 @@
               "icon": "lucide-file",
               "title": "المختصر المفيد اوي"
             }
+          },
+          {
+            "id": "1921b36c083b13c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Multithreading in java/2-Synchronization & Thread safety.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2-Synchronization & Thread safety"
+            }
+          },
+          {
+            "id": "67f6c87e0e5d1adb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data Access Layer Mastery/5-Database Locking.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "5-Database Locking"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -83,7 +118,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "d9ded0d41573333b",
@@ -189,45 +225,45 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f31dc2c3b39f7d1f",
+  "active": "67f6c87e0e5d1adb",
   "lastOpenFiles": [
+    "Spring Interview Prep/04_Spring_Data_JPA_Transactions.md",
+    "Multithreading in java/2-Synchronization & Thread safety.md",
+    "AAA.md",
+    "Spring Interview Prep/99_Gaps_And_Additions.md",
+    "Spring Interview Prep/07_Cross_Topic_Scenarios.md",
+    "JAVA CORE☕/INTERVIEW questions/82-Constructor Privacy.md",
+    "JAVA CORE☕/INTERVIEW questions/56-Is Java Completely Object-Oriented?.md",
+    "JAVA CORE☕/INTERVIEW questions/39-Checked vs UnChecked Exceptions.md",
+    "JAVA CORE☕/INTERVIEW questions/20-Java 8 interface.md",
+    "JAVA CORE☕/INTERVIEW questions/25-Runtime & Compile time Polymorphism.md",
+    "Untitled 8.md",
+    "file:/home/ali/PLAN.md",
+    "Multithreading in java/1-☕ Java Multithreading — المرحلة الأولى.md",
+    "JAVA CORE☕/INTERVIEW questions/77- Can you instantiate an interface in Java? What about anonymous classes?.md",
+    "JAVA CORE☕/INTERVIEW questions/59-Difference between for and while loop.md",
+    "JAVA CORE☕/INTERVIEW questions/27-IOC.md",
+    "JAVA CORE☕/INTERVIEW questions/14-difference between \"DELETE\", \"TRUNCATE\", \"DROP\".md",
+    "JAVA CORE☕/INTERVIEW questions/8.1-super key word some notes.md",
+    "JAVA CORE☕/INTERVIEW questions/8-8. Why can’t we use both \"this()\" and \"super()\" in the same constructor?   - Why must \"super()\" be the first statement?.md",
+    "JAVA CORE☕/INTERVIEW questions/21-Method Reference in Java 8.md",
+    "stocksavvy Tasks docs/المختصر المفيد اوي.md",
     "Pasted image 20261223204825.png",
     "Pasted image 20261223204807.png",
     "Pasted image 20261223204747.png",
     "Pasted image 20261223204741.png",
     "stocksavvy Tasks docs/pipeline    المختصر المفيد.md",
-    "stocksavvy Tasks docs/المختصر المفيد اوي.md",
     "Pasted image 20261223203015.png",
     "Pasted image 20261223203009.png",
     "Pasted image 20261223203003.png",
     "Pasted image 20261223202956.png",
     "Pasted image 20261223202950.png",
     "Pasted image 20261223202944.png",
-    "Pasted image 20261223202937.png",
-    "JAVA CORE☕/INTERVIEW questions/8-8. Why can’t we use both \"this()\" and \"super()\" in the same constructor?   - Why must \"super()\" be the first statement?.md",
     "JAVA CORE☕/INTERVIEW questions/4-How can you ensure a variable is shared across only one instance?.md",
     "JAVA CORE☕/INTERVIEW questions/5-What is a method signature?.md",
     "stocksavvy Tasks docs/P4T2 SPLITTED.md",
     "stocksavvy Tasks docs/P4T2.md",
-    "stocksavvy Tasks docs/P4T2_RAG_Retrieval_Grounding_Chat_Assistant.md",
     "stocksavvy Tasks docs/Unconfirmed 355440.crdownload",
-    "JAVA CORE☕/INTERVIEW questions/63-why java doesnot support multiple inheritence and what is the diamond problem ?.md",
-    "JAVA CORE☕/INTERVIEW questions/64-Programming fund => Arrays vs List.md",
-    "JAVA CORE☕/INTERVIEW questions/83-What happens when a static method and an instance method have the same name in the same class?.md",
-    "JAVA CORE☕/INTERVIEW questions/87-Encapsulation مش معناها Getters &Setters وخلاص.md",
-    "JAVA CORE☕/INTERVIEW questions/92-Important Note On Generics on JAVA.md",
-    "JAVA CORE☕/INTERVIEW questions/49-Important.md",
-    "JAVA CORE☕/INTERVIEW questions/46-Can final method be inherited ?.md",
-    "JAVA CORE☕/INTERVIEW questions/43-Entity Manager.md",
-    "System Design/33-Partitioning.md",
-    "System Design/31.1-Sharding vs Replication.md",
-    "System Design/21-Replication Types, Lag , Data Consistency Across Shards.md",
-    "System Design/20-Failover & Leader Election & split brain.md",
-    "System Design/19-Stale Read.md",
-    "System Design/18-DB Reblication.md",
-    "System Design/31-system-design-interview-simulation.md",
-    "JAVA CORE☕/INTERVIEW questions/103-Variable Hiding trick.md",
-    "JAVA CORE☕/INTERVIEW questions/101-Lombok Constructors in Spring Boot.md",
     "Untitled 2",
     "Linux Funds",
     "م",

@@ -4,7 +4,6 @@
 > ده من أتقل الملفات في أي انترفيو Spring. الأسئلة بتغطي **Hibernate Internals**, **N+1 & MultipleBagFetchException**, **`@Transactional` & Self-Invocation**, **Propagation & Isolation**, **Locking**, و**Flyway** — وكلها مربوطة بأمثلة `Author`, `Book`, `Course`, `Section`, `Lesson`, `Enrollment` من ملاحظاتك.
 
 ---
-
 ## Q1 (Easy): JPA vs Hibernate vs Spring Data JPA & The `int` vs `Integer` ID Trap
 
 > [!question] Interview Question

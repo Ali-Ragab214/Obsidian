@@ -1,6 +1,6 @@
 # الكيانات والعلاقات (Entity Relationships & Ownership)
 
-> **المرجع:** [`../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md`](../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md) · [`../../Kammel_Project_Documentation/05_DATABASE_DESIGN.md`](../../Kammel_Project_Documentation/05_DATABASE_DESIGN.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md`](../../kammel-project-documentation/04_DOMAIN_MODEL.md) · [`../../Kammel_Project_Documentation/05_DATABASE_DESIGN.md`](../../kammel-project-documentation/05_DATABASE_DESIGN.md)  
 > **الملفات المرتبطة:** [project-structure](./project-structure.md) · [feature-dependencies](./feature-dependencies.md) · [database-strategy](./database-strategy.md) · [decisions-and-assumptions](./decisions-and-assumptions.md)
 
 ---

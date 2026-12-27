@@ -1,6 +1,6 @@
 # هيكل المشروع (Target Project Structure)
 
-> **المرجع:** [`../../Kammel_Project_Documentation/03_SYSTEM_ARCHITECTURE.md`](../../Kammel_Project_Documentation/03_SYSTEM_ARCHITECTURE.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/03_SYSTEM_ARCHITECTURE.md`](../../kammel-project-documentation/03_SYSTEM_ARCHITECTURE.md)  
 > **الملفات المرتبطة:** [shared-foundation](./shared-foundation.md) · [feature-dependencies](./feature-dependencies.md)
 
 ---

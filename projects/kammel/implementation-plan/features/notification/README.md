@@ -2,7 +2,7 @@
 
 > **الـ Phase:** 3 · **الأولوية:** P0 · **الترتيب التنفيذي:** 10  
 > **الـ Package:** `com.kammel.features.notification`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md`](../../../Kammel_Project_Documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md) · [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md`](../../../kammel-project-documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md) · [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../kammel-project-documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
 
 ---
 

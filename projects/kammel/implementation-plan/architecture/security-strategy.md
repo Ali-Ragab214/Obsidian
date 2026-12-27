@@ -1,6 +1,6 @@
 # استراتيجية الأمان (Security Strategy)
 
-> **المرجع:** [`../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../kammel-project-documentation/06_SECURITY_AND_MULTI_TENANCY.md)  
 > **الملفات المرتبطة:** [shared-foundation](./shared-foundation.md) · [database-strategy](./database-strategy.md) · [decisions-and-assumptions](./decisions-and-assumptions.md) · [testing-strategy](../testing-strategy.md)
 
 ---

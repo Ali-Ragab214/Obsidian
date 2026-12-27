@@ -2,7 +2,7 @@
 
 > **الـ Phase:** 2 · **الأولوية:** P0 · **الترتيب التنفيذي:** 4  
 > **الـ Package:** `com.kammel.features.member`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md`](../../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md`](../../../kammel-project-documentation/04_DOMAIN_MODEL.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # نظرة عامة على المشروع (Project Overview)
 
-> **المرجع:** [`../../Kammel_Project_Documentation/00_PROJECT_OVERVIEW.md`](../../Kammel_Project_Documentation/00_PROJECT_OVERVIEW.md) · [`../../0-doc.md`](../../0-doc.md) · [`../../1-doc2.md`](../../1-doc2.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/00_PROJECT_OVERVIEW.md`](../../kammel-project-documentation/00_PROJECT_OVERVIEW.md) · [`../../0-doc.md`](../../0-doc.md) · [`../../1-doc2.md`](../../1-doc2.md)  
 > **الملفات المرتبطة:** [requirements-traceability](./requirements-traceability.md) · [decisions-and-assumptions](./decisions-and-assumptions.md) · [project-structure](./project-structure.md)
 
 ---

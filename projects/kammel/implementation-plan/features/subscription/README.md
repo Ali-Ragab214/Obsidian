@@ -2,7 +2,7 @@
 
 > **الـ Phase:** 2 · **الأولوية:** P0 · **الترتيب التنفيذي:** 6  
 > **الـ Package:** `com.kammel.features.subscription`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../kammel-project-documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
 
 ---
 

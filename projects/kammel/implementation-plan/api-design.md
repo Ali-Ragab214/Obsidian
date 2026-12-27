@@ -1,6 +1,6 @@
 # تصميم الـ API العام (Global API Design)
 
-> **المرجع:** [`../Kammel_Project_Documentation/07_API_DESIGN.md`](../Kammel_Project_Documentation/07_API_DESIGN.md)  
+> **المرجع:** [`../Kammel_Project_Documentation/07_API_DESIGN.md`](../kammel-project-documentation/07_API_DESIGN.md)  
 > **الملفات المرتبطة:** [shared-foundation](./architecture/shared-foundation.md) · [security-strategy](./architecture/security-strategy.md) · [feature-dependencies](./architecture/feature-dependencies.md)
 
 ---

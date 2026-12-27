@@ -2,7 +2,7 @@
 
 > **الـ Phase:** 2 · **الأولوية:** P0 · **الترتيب التنفيذي:** 7  
 > **الـ Package:** `com.kammel.features.payment`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md) · [`../../../Kammel_Project_Documentation/07_API_DESIGN.md`](../../../Kammel_Project_Documentation/07_API_DESIGN.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../kammel-project-documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md) · [`../../../Kammel_Project_Documentation/07_API_DESIGN.md`](../../../kammel-project-documentation/07_API_DESIGN.md)
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **الـ Phase:** 3 · **الأولوية:** P0 · **الترتيب التنفيذي:** 11 (آخر Feature)  
 > **الـ Package:** `com.kammel.features.reporting`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/07_API_DESIGN.md`](../../../Kammel_Project_Documentation/07_API_DESIGN.md) · [`../../../Kammel_Project_Documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md`](../../../Kammel_Project_Documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/07_API_DESIGN.md`](../../../kammel-project-documentation/07_API_DESIGN.md) · [`../../../Kammel_Project_Documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md`](../../../kammel-project-documentation/11_BACKGROUND_JOBS_AND_NOTIFICATIONS.md)
 
 ---
 

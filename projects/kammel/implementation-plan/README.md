@@ -12,7 +12,7 @@
 
 الملفات دي هي **خطة التنفيذ العملية** لمشروع كمّل، مبنية على الوثائق الأصلية الموجودة في:
 
-- [`../Kammel_Project_Documentation/`](../Kammel_Project_Documentation/README.md) — الوثائق التقنية المرجعية (Primary Source of Truth).
+- [`../Kammel_Project_Documentation/`](../kammel-project-documentation/README.md) — الوثائق التقنية المرجعية (Primary Source of Truth).
 - [`../0-doc.md`](../0-doc.md) — وثيقة المنتج الأصلية.
 - [`../1-doc2.md`](../1-doc2.md) — التقييم الهندسي والملاحظات على النطاق.
 - [`../implementation-blueprint/`](../implementation-blueprint/00-project-overview.md) — Blueprint سابق بنفس فلسفة الـ Feature-Based.

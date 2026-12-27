@@ -2,7 +2,7 @@
 
 > **مسار الملف:** `implementation-blueprint/04-shared-components.md`  
 > **الحالة:** معتمد للتنفيذ (Approved for Implementation)  
-> **المرجع:** [01-target-project-structure.md](./01-target-project-structure.md) · [03-entity-relationships.md](./03-entity-relationships.md) · [06-security-and-multi-tenancy.md](../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md)
+> **المرجع:** [01-target-project-structure.md](./01-target-project-structure.md) · [03-entity-relationships.md](./03-entity-relationships.md) · [06-security-and-multi-tenancy.md](../kammel-project-documentation/06_SECURITY_AND_MULTI_TENANCY.md)
 
 ---
 

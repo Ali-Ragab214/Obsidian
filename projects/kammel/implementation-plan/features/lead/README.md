@@ -1,7 +1,7 @@
 # Lead — قمع المبيعات (P1)
 
 > **الـ Phase:** Post-MVP · **الأولوية:** P1 · **الـ Package:** `com.kammel.features.lead`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/02_MVP_AND_PRODUCT_ROADMAP.md`](../../../Kammel_Project_Documentation/02_MVP_AND_PRODUCT_ROADMAP.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/02_MVP_AND_PRODUCT_ROADMAP.md`](../../../kammel-project-documentation/02_MVP_AND_PRODUCT_ROADMAP.md)
 
 ---
 

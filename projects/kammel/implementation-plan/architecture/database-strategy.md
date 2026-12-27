@@ -1,6 +1,6 @@
 # استراتيجية قاعدة البيانات (Database Strategy)
 
-> **المرجع:** [`../../Kammel_Project_Documentation/05_DATABASE_DESIGN.md`](../../Kammel_Project_Documentation/05_DATABASE_DESIGN.md) · [`../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/05_DATABASE_DESIGN.md`](../../kammel-project-documentation/05_DATABASE_DESIGN.md) · [`../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../kammel-project-documentation/06_SECURITY_AND_MULTI_TENANCY.md)  
 > **الملفات المرتبطة:** [entity-relationships](./entity-relationships.md) · [security-strategy](./security-strategy.md) · [decisions-and-assumptions](./decisions-and-assumptions.md)
 
 ---

@@ -1,6 +1,6 @@
 # استراتيجية الاختبارات (Testing Strategy)
 
-> **المرجع:** [`../Kammel_Project_Documentation/10_TESTING_STRATEGY.md`](../Kammel_Project_Documentation/10_TESTING_STRATEGY.md)  
+> **المرجع:** [`../Kammel_Project_Documentation/10_TESTING_STRATEGY.md`](../kammel-project-documentation/10_TESTING_STRATEGY.md)  
 > **الملفات المرتبطة:** [requirements-traceability](./architecture/requirements-traceability.md) · [security-strategy](./architecture/security-strategy.md) · [database-strategy](./architecture/database-strategy.md)
 
 ---

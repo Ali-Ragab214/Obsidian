@@ -1,7 +1,7 @@
 # Shift — مطابقة ورديات الكاش (P1)
 
 > **الـ Phase:** Post-MVP · **الأولوية:** P1 · **الـ Package:** `com.kammel.features.shift`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../kammel-project-documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
 
 ---
 

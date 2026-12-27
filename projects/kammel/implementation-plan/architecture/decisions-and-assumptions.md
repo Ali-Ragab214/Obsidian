@@ -1,6 +1,6 @@
 # القرارات والافتراضات والتعارضات (Decisions, Assumptions & Conflicts)
 
-> **المرجع:** [`../../Kammel_Project_Documentation/README.md`](../../Kammel_Project_Documentation/README.md) · [`../../0-doc.md`](../../0-doc.md) · [`../../1-doc2.md`](../../1-doc2.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/README.md`](../../kammel-project-documentation/README.md) · [`../../0-doc.md`](../../0-doc.md) · [`../../1-doc2.md`](../../1-doc2.md)  
 > **الهدف:** تسجيل كل قرار معماري، وكل تعارض بين الوثائق، وكل افتراض محتاج تأكيد — عشان التنفيذ يمشي بدون تخمين.
 
 ---

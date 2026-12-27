@@ -1,6 +1,6 @@
 # تتبع المتطلبات (Requirements Traceability)
 
-> **المرجع:** [`../../Kammel_Project_Documentation/01_BUSINESS_REQUIREMENTS.md`](../../Kammel_Project_Documentation/01_BUSINESS_REQUIREMENTS.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/01_BUSINESS_REQUIREMENTS.md`](../../kammel-project-documentation/01_BUSINESS_REQUIREMENTS.md)  
 > **الهدف:** التأكد إن كل Business Requirement (BR) له Feature مالكة، وTask تنفيذي، وTest يثبته.
 
 ---

@@ -1,6 +1,6 @@
 # الـ Shared Foundation — المكونات المشتركة
 
-> **المرجع:** [`../../Kammel_Project_Documentation/03_SYSTEM_ARCHITECTURE.md`](../../Kammel_Project_Documentation/03_SYSTEM_ARCHITECTURE.md) · [`../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md)  
+> **المرجع:** [`../../Kammel_Project_Documentation/03_SYSTEM_ARCHITECTURE.md`](../../kammel-project-documentation/03_SYSTEM_ARCHITECTURE.md) · [`../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../kammel-project-documentation/06_SECURITY_AND_MULTI_TENANCY.md)  
 > **الملفات المرتبطة:** [project-structure](./project-structure.md) · [security-strategy](./security-strategy.md) · [database-strategy](./database-strategy.md)
 
 ---

@@ -2,7 +2,7 @@
 
 > **الـ Phase:** 1 (Core) / 3 (API) · **الأولوية:** P0 · **الترتيب التنفيذي:** 3  
 > **الـ Package:** `com.kammel.features.audit`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md`](../../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md) · [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/04_DOMAIN_MODEL.md`](../../../kammel-project-documentation/04_DOMAIN_MODEL.md) · [`../../../Kammel_Project_Documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md`](../../../kammel-project-documentation/08_BUSINESS_LOGIC_AND_STATE_MACHINES.md)
 
 ---
 

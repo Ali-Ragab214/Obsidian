@@ -2,7 +2,7 @@
 
 > **الـ Phase:** 1 · **الأولوية:** P0 · **الترتيب التنفيذي:** 2  
 > **الـ Package:** `com.kammel.features.identity`  
-> **المرجع:** [`../../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md)
+> **المرجع:** [`../../../Kammel_Project_Documentation/06_SECURITY_AND_MULTI_TENANCY.md`](../../../kammel-project-documentation/06_SECURITY_AND_MULTI_TENANCY.md)
 
 ---
 

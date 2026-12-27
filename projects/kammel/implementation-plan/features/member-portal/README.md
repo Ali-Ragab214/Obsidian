@@ -1,7 +1,7 @@
 # Member Portal — تطبيق العضو PWA (P1)
 
 > **الـ Phase:** Post-MVP · **الأولوية:** P1 · **الـ Package:** `com.kammel.features.memberportal`  
-> **المرجع:** [`../../../0-doc.md`](../../../0-doc.md) (القسم 10) · [`../../../Kammel_Project_Documentation/01_BUSINESS_REQUIREMENTS.md`](../../../Kammel_Project_Documentation/01_BUSINESS_REQUIREMENTS.md)
+> **المرجع:** [`../../../0-doc.md`](../../../0-doc.md) (القسم 10) · [`../../../Kammel_Project_Documentation/01_BUSINESS_REQUIREMENTS.md`](../../../kammel-project-documentation/01_BUSINESS_REQUIREMENTS.md)
 
 ---
 

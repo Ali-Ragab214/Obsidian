@@ -6,10 +6,10 @@ Personal Obsidian study notes organized by topic. Notes and images keep their or
 
 - [Java](java/) — core Java, OOP, collections, generics, streams, exceptions, multithreading, JVM internals, JDBC, Maven, design patterns, testing
 - [Spring](spring/) — Spring Core, Spring Boot, web/Servlet, data access, security, architecture, Spring AI
+- [System Design](system-design/) — scalability, reliability, architecture, APIs, idempotency
 - [Interview Questions](interview-questions/) — Java, Spring, system design, and database interview material
 - [Backend](backend/) — HTTP/web, caching, Kafka, networking, WebSocket
 - [Databases](databases/) — database fundamentals, indexing, MySQL
-- [System Design](system-design/) — scalability, reliability, architecture, APIs, idempotency
 - [Web](web/) — frontend and backend frameworks
 - [AI](ai/) — roadmaps, fundamentals, generative AI
 - [Projects](projects/) — StockSavvy, Kammel, Courses Pilot, Medability, contract lifecycle management

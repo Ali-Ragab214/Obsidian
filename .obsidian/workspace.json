@@ -4,62 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "6e5c767f017b8b42",
+        "id": "2c4659c883fee4fa",
         "type": "tabs",
         "children": [
           {
-            "id": "f31dc2c3b39f7d1f",
+            "id": "83f39a9d7cc857a8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "stocksavvy Tasks docs/المختصر المفيد اوي.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "المختصر المفيد اوي"
-            }
-          },
-          {
-            "id": "1921b36c083b13c3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Multithreading in java/2-Synchronization & Thread safety.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "2-Synchronization & Thread safety"
-            }
-          },
-          {
-            "id": "67f6c87e0e5d1adb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data Access Layer Mastery/5-Database Locking.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "5-Database Locking"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -118,7 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 277.5807304382324,
     "collapsed": true
   },
   "right": {
@@ -225,54 +183,54 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "67f6c87e0e5d1adb",
+  "active": "83f39a9d7cc857a8",
   "lastOpenFiles": [
-    "Spring Interview Prep/04_Spring_Data_JPA_Transactions.md",
-    "Multithreading in java/2-Synchronization & Thread safety.md",
-    "AAA.md",
-    "Spring Interview Prep/99_Gaps_And_Additions.md",
-    "Spring Interview Prep/07_Cross_Topic_Scenarios.md",
-    "JAVA CORE☕/INTERVIEW questions/82-Constructor Privacy.md",
-    "JAVA CORE☕/INTERVIEW questions/56-Is Java Completely Object-Oriented?.md",
-    "JAVA CORE☕/INTERVIEW questions/39-Checked vs UnChecked Exceptions.md",
-    "JAVA CORE☕/INTERVIEW questions/20-Java 8 interface.md",
-    "JAVA CORE☕/INTERVIEW questions/25-Runtime & Compile time Polymorphism.md",
-    "Untitled 8.md",
-    "file:/home/ali/PLAN.md",
-    "Multithreading in java/1-☕ Java Multithreading — المرحلة الأولى.md",
-    "JAVA CORE☕/INTERVIEW questions/77- Can you instantiate an interface in Java? What about anonymous classes?.md",
-    "JAVA CORE☕/INTERVIEW questions/59-Difference between for and while loop.md",
-    "JAVA CORE☕/INTERVIEW questions/27-IOC.md",
-    "JAVA CORE☕/INTERVIEW questions/14-difference between \"DELETE\", \"TRUNCATE\", \"DROP\".md",
-    "JAVA CORE☕/INTERVIEW questions/8.1-super key word some notes.md",
-    "JAVA CORE☕/INTERVIEW questions/8-8. Why can’t we use both \"this()\" and \"super()\" in the same constructor?   - Why must \"super()\" be the first statement?.md",
-    "JAVA CORE☕/INTERVIEW questions/21-Method Reference in Java 8.md",
-    "stocksavvy Tasks docs/المختصر المفيد اوي.md",
+    "5-interview-questions/database/2-SQL LEFT JOIN ON vs WHERE.md",
+    "system-design/z-REST.md",
+    "system-design/System Design - Gap Analysis Report.md",
+    "system-design/Software Design.md",
+    "system-design/9-Availability.md",
+    "system-design/8-Scalability.md",
+    "system-design/7-Performance.md",
+    "system-design/6-System Constraints.md",
+    "system-design/5-Quality attributes (Non Functional reqs).md",
+    "system-design/4.1-Use Case vs Feature.md",
+    "system-design/4-Feature Requirements.md",
+    "system-design/33-Partitioning.md",
+    "system-design/32-CAP Theorem  & Base.md",
+    "system-design/31.1-Sharding vs Replication.md",
+    "system-design/30-Api Versioning.md",
+    "system-design/3-Lecture 1 — Introduction to Software Architecture & System Requirements.md",
+    "system-design/29-Idempotency Code.md",
+    "system-design/28-Idempotency to record video.md",
+    "system-design/27-Idempotency Response Miss.md",
+    "system-design/26-Idempotency Key.md",
+    "system-design/25-Idempotency exp.md",
+    "system-design/24-Idempotency.md",
+    "system-design/22-Rate Limiting.md",
+    "system-design/23-Message Queues.md",
+    "system-design/21-Replication Types, Lag , Data Consistency Across Shards.md",
+    "system-design/20-Failover & Leader Election & split brain.md",
+    "system-design",
+    "spring/07-spring-ai/spring-ai/section3",
+    "spring/07-spring-ai/spring-ai/section2",
+    "spring/07-spring-ai/spring-ai/section-1",
+    "spring/05-spring-security/last-edition/day1",
+    "spring/04-data-access/orm/day1",
+    "spring/07-spring-ai/spring-ai",
+    "spring/07-spring-ai/dan-vega-spring-ai",
+    "spring/06-architecture/multi-tenancy",
+    "spring/06-architecture/feature-based-architecture",
+    "assets/images/Pasted image 20261229232456.png",
+    "assets/images/Pasted image 20261229232447.png",
+    "assets/images/Pasted image 20261229232041.png",
+    "assets/images/Pasted image 20261229144851.png",
     "Pasted image 20261223204825.png",
     "Pasted image 20261223204807.png",
     "Pasted image 20261223204747.png",
     "Pasted image 20261223204741.png",
-    "stocksavvy Tasks docs/pipeline    المختصر المفيد.md",
     "Pasted image 20261223203015.png",
     "Pasted image 20261223203009.png",
-    "Pasted image 20261223203003.png",
-    "Pasted image 20261223202956.png",
-    "Pasted image 20261223202950.png",
-    "Pasted image 20261223202944.png",
-    "JAVA CORE☕/INTERVIEW questions/4-How can you ensure a variable is shared across only one instance?.md",
-    "JAVA CORE☕/INTERVIEW questions/5-What is a method signature?.md",
-    "stocksavvy Tasks docs/P4T2 SPLITTED.md",
-    "stocksavvy Tasks docs/P4T2.md",
-    "stocksavvy Tasks docs/Unconfirmed 355440.crdownload",
-    "Untitled 2",
-    "Linux Funds",
-    "م",
-    "Spring Interview Prep",
-    "Linkedin Posts",
-    "Youtube",
-    "stocksavvy Tasks docs",
-    "JAVA CORE☕/XX8HscQN",
-    "Stock savvy notes",
     "Untitled.canvas",
     "x/Untitled.canvas"
   ]

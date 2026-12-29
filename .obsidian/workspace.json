@@ -76,8 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 277.5807304382324,
-    "collapsed": true
+    "width": 277.5807304382324
   },
   "right": {
     "id": "d9ded0d41573333b",
@@ -207,8 +206,8 @@
     "system-design/26-Idempotency Key.md",
     "system-design/25-Idempotency exp.md",
     "system-design/24-Idempotency.md",
-    "system-design/22-Rate Limiting.md",
     "system-design/23-Message Queues.md",
+    "system-design/22-Rate Limiting.md",
     "system-design/21-Replication Types, Lag , Data Consistency Across Shards.md",
     "system-design/20-Failover & Leader Election & split brain.md",
     "system-design",
@@ -217,10 +216,10 @@
     "spring/07-spring-ai/spring-ai/section-1",
     "spring/05-spring-security/last-edition/day1",
     "spring/04-data-access/orm/day1",
-    "spring/07-spring-ai/spring-ai",
-    "spring/07-spring-ai/dan-vega-spring-ai",
     "spring/06-architecture/multi-tenancy",
     "spring/06-architecture/feature-based-architecture",
+    "spring/06-architecture/design-notes",
+    "spring/06-architecture/cqrs",
     "assets/images/Pasted image 20261229232456.png",
     "assets/images/Pasted image 20261229232447.png",
     "assets/images/Pasted image 20261229232041.png",

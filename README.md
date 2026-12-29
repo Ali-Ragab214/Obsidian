@@ -25,11 +25,11 @@ Personal Obsidian study notes organized by topic. Notes and images keep their or
 
 ## Interview entry points
 
-- [Java Core Comprehensive Interview Questions](<interview-questions/java/JAVA_CORE_COMPREHENSIVE_INTERVIEW_QUESTIONS.md>)
-- [Spring Boot Interview Guide](<interview-questions/spring/spring-boot-interview-guide/00_INDEX.md>)
-- [Spring Interview Prep](<interview-questions/spring/spring-interview-prep/00_INDEX.md>)
-- [System Design Interview Simulation](<interview-questions/system-design/31-system-design-interview-simulation.md>)
-- [SQL Interview Roadmap](<interview-questions/database/1-military service interview.md>)
+- [Java Core Comprehensive Interview Questions](<JAVA_CORE_COMPREHENSIVE_INTERVIEW_QUESTIONS.md>)
+- [Spring Boot Interview Guide](<5-interview-questions/spring/spring-boot-interview-guide/00_INDEX.md>)
+- [Spring Interview Prep](<5-interview-questions/spring/spring-interview-prep/00_INDEX.md>)
+- [System Design Interview Simulation](<31-system-design-interview-simulation.md>)
+- [SQL Interview Roadmap](<1-military service interview.md>)
 
 ## Assets
 

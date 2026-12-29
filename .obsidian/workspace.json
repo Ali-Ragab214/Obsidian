@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "6e5c767f017b8b42",
+        "id": "2c4659c883fee4fa",
         "type": "tabs",
         "children": [
           {
-            "id": "f31dc2c3b39f7d1f",
+            "id": "83f39a9d7cc857a8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "stocksavvy Tasks docs/المختصر المفيد اوي.md",
+                "file": "5-interview-questions/database/2-SQL LEFT JOIN ON vs WHERE.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,45 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "المختصر المفيد اوي"
-            }
-          },
-          {
-            "id": "1921b36c083b13c3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Multithreading in java/2-Synchronization & Thread safety.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "2-Synchronization & Thread safety"
-            }
-          },
-          {
-            "id": "67f6c87e0e5d1adb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Data Access Layer Mastery/5-Database Locking.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "5-Database Locking"
+              "title": "2-SQL LEFT JOIN ON vs WHERE"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -118,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 277.5807304382324,
     "collapsed": true
   },
   "right": {
@@ -225,10 +190,29 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "67f6c87e0e5d1adb",
+  "active": "83f39a9d7cc857a8",
   "lastOpenFiles": [
-    "Spring Interview Prep/04_Spring_Data_JPA_Transactions.md",
+    "assets/images/Pasted image 20261229232456.png",
+    "assets/images/Pasted image 20261229232447.png",
+    "assets/images/Pasted image 20261229232041.png",
+    "4-backend/0-REST API Design.md",
+    "5-interview-questions/database/2-SQL LEFT JOIN ON vs WHERE.md",
+    "databases/Untitled",
+    "assets/images/Pasted image 20261229144851.png",
+    "README.md",
+    "5-interview-questions/Interview_Simulation.md",
+    "5-interview-questions/0-interview  topics.md",
+    "inbox/notes.md",
+    "personal/Untitled 8.md",
+    "ai/fundamentals/week2/2-Tokens.md",
+    "ai/fundamentals/week2/1-What is LLM  and how it works?.md",
+    "stocksavvy Tasks docs/المختصر المفيد اوي.md",
     "Multithreading in java/2-Synchronization & Thread safety.md",
+    "Logging/2-Phase2 Slf4j.md",
+    "Linux Funds/1-# Linux Fundamentals for DevOps.md",
+    "For CV/Notes.md",
+    "Data Access Layer Mastery/5-Database Locking.md",
+    "Spring Interview Prep/04_Spring_Data_JPA_Transactions.md",
     "AAA.md",
     "Spring Interview Prep/99_Gaps_And_Additions.md",
     "Spring Interview Prep/07_Cross_Topic_Scenarios.md",
@@ -238,31 +222,13 @@
     "JAVA CORE☕/INTERVIEW questions/20-Java 8 interface.md",
     "JAVA CORE☕/INTERVIEW questions/25-Runtime & Compile time Polymorphism.md",
     "Untitled 8.md",
-    "file:/home/ali/PLAN.md",
-    "Multithreading in java/1-☕ Java Multithreading — المرحلة الأولى.md",
-    "JAVA CORE☕/INTERVIEW questions/77- Can you instantiate an interface in Java? What about anonymous classes?.md",
-    "JAVA CORE☕/INTERVIEW questions/59-Difference between for and while loop.md",
-    "JAVA CORE☕/INTERVIEW questions/27-IOC.md",
-    "JAVA CORE☕/INTERVIEW questions/14-difference between \"DELETE\", \"TRUNCATE\", \"DROP\".md",
-    "JAVA CORE☕/INTERVIEW questions/8.1-super key word some notes.md",
-    "JAVA CORE☕/INTERVIEW questions/8-8. Why can’t we use both \"this()\" and \"super()\" in the same constructor?   - Why must \"super()\" be the first statement?.md",
-    "JAVA CORE☕/INTERVIEW questions/21-Method Reference in Java 8.md",
-    "stocksavvy Tasks docs/المختصر المفيد اوي.md",
     "Pasted image 20261223204825.png",
     "Pasted image 20261223204807.png",
     "Pasted image 20261223204747.png",
     "Pasted image 20261223204741.png",
-    "stocksavvy Tasks docs/pipeline    المختصر المفيد.md",
     "Pasted image 20261223203015.png",
     "Pasted image 20261223203009.png",
     "Pasted image 20261223203003.png",
-    "Pasted image 20261223202956.png",
-    "Pasted image 20261223202950.png",
-    "Pasted image 20261223202944.png",
-    "JAVA CORE☕/INTERVIEW questions/4-How can you ensure a variable is shared across only one instance?.md",
-    "JAVA CORE☕/INTERVIEW questions/5-What is a method signature?.md",
-    "stocksavvy Tasks docs/P4T2 SPLITTED.md",
-    "stocksavvy Tasks docs/P4T2.md",
     "stocksavvy Tasks docs/Unconfirmed 355440.crdownload",
     "Untitled 2",
     "Linux Funds",
@@ -272,7 +238,6 @@
     "Youtube",
     "stocksavvy Tasks docs",
     "JAVA CORE☕/XX8HscQN",
-    "Stock savvy notes",
     "Untitled.canvas",
     "x/Untitled.canvas"
   ]

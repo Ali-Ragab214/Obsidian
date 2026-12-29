@@ -49,7 +49,7 @@ flowchart LR
 
 ### 6. Source
 - [[2-ITI Security]]
-- [[spring/05-spring-security/roadmap-notes/3-]]
+- [[2-spring/05-spring-security/roadmap-notes/3-]]
 - [[user entity]]
 
 ---

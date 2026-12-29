@@ -70,7 +70,7 @@ sequenceDiagram
 
 ### 6. Source
 - [[🧠 1-رحلة الـ Request داخل Spring MVC + Servlet Container1]]
-- [[spring/05-spring-security/roadmap-notes/1-]]
+- [[2-spring/05-spring-security/roadmap-notes/1-]]
 - [[3-FILTERS]]
 
 ---

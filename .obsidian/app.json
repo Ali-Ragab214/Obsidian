@@ -9,5 +9,7 @@
   "defaultViewMode": "source",
   "livePreview": true,
   "attachmentFolderPath": "assets/images",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "showLineNumber": false,
+  "rightToLeft": false
 }

@@ -535,8 +535,8 @@ sequenceDiagram
 - **اللي الانترفيور بيختبره:** وعيك بمشاكل الـ Concurrency وحماية سلامة البيانات.
 
 ### 6. Source
-- [[115-Optimistic Locking]]
-- [[108-Soft & Hard Deletion]]
+- [[6-Optimistic Locking]]
+- [[4-Soft & Hard Deletion]]
 - [[99_Gaps_And_Additions#5. Pessimistic Locking & HikariCP]]
 
 ---
